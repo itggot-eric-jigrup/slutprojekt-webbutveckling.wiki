@@ -1,3 +1,14 @@
+# 2018-05-04
+
+## Vad har jag gjort idag?
+jag har börjat med min sida och försöker få min hamburgermeny att fungera med java scriptet jag använder. jag har börjat med stasis oc skriver mina html i erb och mina css med scss.
+
+## vad har varit svårt? 
+jag spenderade lång tid med att försöka göra en specifik sak med min meny genom att få den att pusha alla element åt öger men efter en hel lektion med arbete på det gör jag den enklare varianten genom att använda position absolute för att bara få min meny att lägga sig över sidan så som jag vill med en knapp som ska komma för att kunna stänga ner den.
+
+## vad ska jag göra till nästa gång?
+jag ska bygga vidarre på min första ´sida oc få den fungera så att jag kan sedan anpassa den till desktop.
+
 # 2018-04-27
 
 ## vad har jag gjort idag? 
