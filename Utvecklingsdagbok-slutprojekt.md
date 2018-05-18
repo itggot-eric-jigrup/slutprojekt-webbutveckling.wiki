@@ -1,3 +1,14 @@
+# 2018-05-18
+
+## Vad har jag gjort idag? (och igår)
+Jag har byggt klart sklettet till första sidan och kopplat ihop min javascript meny till sidan så att den fungerar. jag har laggt till en scrollbar på sidan samt alla element på första sidan. Jag har byggt up dem andra sidorna och försökt fixa med games sidan så att första delen finns på den. 
+
+## Vad har varit svårt?
+det svåra har varit att förstå hur java fungerar samt hur man ska bygga up delarna i sidan som att använda sig av en scroll funktion samt pixel mått.
+
+## Vad ska jag göra till nästa gång?
+jag ska göra klart stylingen på min meny och göra klart games sidan så jag kan börja photoshopa mina bilder.
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
