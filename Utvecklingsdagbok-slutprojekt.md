@@ -1,3 +1,13 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+Jag har under tiden sedan min senaste dokumentering byggt upp sidans olika delar i detalj. jag fixade ett bildspel med javascrip till den tredje sidan. Jag har fixat med den andra sidan och jag har photoshopat två bilden till min sida där jag använt mig av lager maskar. Jag har bygt skilnader mellan sidorna som hur dem är uppbyggda i grunden med sin container. sidan är just nu i nu läget klar 
+
+## Vad har varit svårt?
+Det svåraste har varit att fixa alla små buggar i spelet som att footern låg utanför min grid och att elemetn inte la sig brevid varandra. det svaåraste har varit bildsliden och få den att fungera som den gör i nuläget men photoshopen har varit svårt då jag inte viste hur man skulle göra visa funktioner med jag togf hjälp av kompisar och lyckades få dem klara.
+
+## Finns ingen nästa gång. (typ)
+
 # 2018-05-18
 
 ## Vad har jag gjort idag? (och igår)
